@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="title desc">
+<title id="title">Vista ilustrativa de compilación y pantalla inicial de Revistas UTEQ</title><desc id="desc">Esquema del comando Gradle y maqueta basada en el XML del proyecto. Compilación no ejecutada ni verificada.</desc>
+<rect width="1280" height="820" rx="24" fill="#101916"/>
+<g font-family="Arial, sans-serif">
+<text x="48" y="56" fill="#f5c542" font-size="15" font-weight="bold" letter-spacing="3">REVISTAS UTEQ · ANDROID / KOTLIN</text>
+<text x="48" y="102" fill="#fff" font-size="36" font-weight="bold">Compilación y vista de la aplicación</text>
+<text x="48" y="134" fill="#a5b8ac" font-size="17">Ilustración técnica basada en el código publicado · No es una captura de ejecución</text>
+<rect x="48" y="175" width="778" height="542" rx="16" fill="#202b26" stroke="#44544b"/>
+<path d="M64 175 H810 Q826 175 826 191 V228 H48 V191 Q48 175 64 175" fill="#303c35"/>
+<circle cx="70" cy="201" r="6" fill="#ec756d"/><circle cx="91" cy="201" r="6" fill="#f5c542"/><circle cx="112" cy="201" r="6" fill="#80cfa0"/>
+<text x="140" y="207" font-size="17" font-weight="bold" fill="#e8f1eb">Android Studio · Terminal</text>
+<rect x="72" y="251" width="730" height="150" rx="10" fill="#121c17"/>
+<g font-family="Consolas, monospace" font-size="18">
+<text x="92" y="283" fill="#9aafa0"># Desde la raíz del proyecto (Windows)</text>
+<text x="92" y="320" fill="#f4f7f4">PS apprevista_UEQ&gt; .\gradlew.bat assembleDebug</text>
+<text x="92" y="362" fill="#f5c542">Estado: ejecución pendiente de verificar</text>
+</g>
+<text x="76" y="445" fill="#e3eee7" font-size="19" font-weight="bold">Flujo previsto de compilación</text>
+<g font-size="16">
+<rect x="76" y="467" width="213" height="92" rx="10" fill="#293e32" stroke="#54715f"/><text x="94" y="496" fill="#8ed3a8" font-weight="bold">01 · Gradle Sync</text><text x="94" y="525" fill="#e5efe8">SDK y dependencias</text>
+<path d="M293 512 h22 m-7 -7 7 7 -7 7" fill="none" stroke="#9aafa0" stroke-width="2"/>
+<rect x="320" y="467" width="213" height="92" rx="10" fill="#293e32" stroke="#54715f"/><text x="338" y="496" fill="#8ed3a8" font-weight="bold">02 · assembleDebug</text><text x="338" y="525" fill="#e5efe8">Kotlin y recursos XML</text>
+<path d="M537 512 h22 m-7 -7 7 7 -7 7" fill="none" stroke="#9aafa0" stroke-width="2"/>
+<rect x="564" y="467" width="238" height="92" rx="10" fill="#293e32" stroke="#54715f"/><text x="582" y="496" fill="#8ed3a8" font-weight="bold">03 · APK debug</text><text x="582" y="525" fill="#e5efe8">Instalación y prueba</text>
+</g>
+<text x="76" y="603" fill="#a5b8ac" font-size="15">Ruta esperada del APK si la compilación finaliza correctamente:</text>
+<text x="76" y="631" fill="#e3eee7" font-family="Consolas, monospace" font-size="17">app/build/outputs/apk/debug/app-debug.apk</text>
+<rect x="76" y="654" width="726" height="40" rx="8" fill="#3a3320"/><text x="92" y="679" font-size="15" font-weight="bold" fill="#f5c542">Sin resultado de compilación confirmado.</text>
+<!-- Maqueta basada en activity_main.xml -->
+<rect x="879" y="169" width="346" height="568" rx="34" fill="#080e0b" stroke="#687970" stroke-width="2"/>
+<rect x="890" y="181" width="324" height="544" rx="25" fill="#f4f7f4"/>
+<rect x="1012" y="189" width="80" height="9" rx="5" fill="#121c17"/>
+<rect x="897" y="213" width="310" height="60" rx="8" fill="#fff"/>
+<rect x="906" y="224" width="40" height="37" rx="8" fill="#005f27"/>
+<text x="926" y="247" text-anchor="middle" fill="#f5c542" font-size="12" font-weight="bold">UTEQ</text>
+<text x="954" y="239" fill="#003d1a" font-size="16" font-weight="bold">Biblioteca científica</text>
+<text x="954" y="255" fill="#54685b" font-size="9.8">Universidad Técnica Estatal de Quevedo</text>
+<rect x="903" y="282" width="298" height="170" rx="17" fill="#003d1a"/>
+<path d="M903 299 Q903 282 920 282 H1184 Q1201 282 1201 299 V349 H903Z" fill="#005f27"/>
+<g fill="none" stroke="#b8d5bf" stroke-width="2"><path d="M1017 335 V310 L1052 293 1087 310 V335 M1008 335 H1096 M1030 335 V313 M1044 335 V313 M1060 335 V313 M1074 335 V313"/></g>
+<text x="1052" y="345" text-anchor="middle" fill="#dcefe2" font-size="9">Imagen institucional · espacio ilustrativo</text>
+<text x="918" y="372" fill="#f5c542" font-size="10" letter-spacing="1.1" font-weight="bold">INVESTIGACIÓN UTEQ</text>
+<text x="918" y="397" fill="#fff" font-size="22" font-weight="bold">Revistas científicas</text>
+<text x="918" y="418" fill="#e1efe5" font-size="11">Explora ediciones, artículos y</text>
+<text x="918" y="432" fill="#e1efe5" font-size="11">conocimiento académico.</text>
+<text x="909" y="479" fill="#003d1a" font-size="18" font-weight="bold">Catálogo de revistas</text>
+<text x="909" y="498" fill="#54685b" font-size="10">Catálogo local de respaldo · Vista ilustrativa</text>
+<g font-size="12" font-weight="bold" fill="#003d1a">
+<rect x="903" y="509" width="298" height="56" rx="10" fill="#fff" stroke="#d6e5da"/><rect x="912" y="516" width="36" height="42" rx="3" fill="#005f27"/><path d="M919 525 H941 M919 532 H937 M919 548 H941" stroke="#dcefe2" stroke-width="2"/><text x="958" y="533">Ciencias Sociales</text><text x="958" y="549">y Económicas</text><text x="1180" y="542" font-size="18">›</text>
+<rect x="903" y="574" width="298" height="56" rx="10" fill="#fff" stroke="#d6e5da"/><rect x="912" y="581" width="36" height="42" rx="3" fill="#487c55"/><path d="M919 590 H941 M919 597 H937 M919 613 H941" stroke="#dcefe2" stroke-width="2"/><text x="958" y="605">Ciencia y Tecnología</text><text x="1180" y="607" font-size="18">›</text>
+<rect x="903" y="639" width="298" height="56" rx="10" fill="#fff" stroke="#d6e5da"/><rect x="912" y="646" width="36" height="42" rx="3" fill="#d4a017"/><path d="M919 655 H941 M919 662 H937 M919 678 H941" stroke="#fff" stroke-width="2"/><text x="958" y="671">InGenio</text><text x="1180" y="672" font-size="18">›</text>
+</g>
+<rect x="1010" y="712" width="84" height="4" rx="2" fill="#303c35"/>
+<text x="1052" y="758" text-anchor="middle" fill="#a5b8ac" font-size="14">Maqueta de la interfaz XML</text>
+<path d="M48 780 H1230" stroke="#44544b"/>
+<text x="48" y="804" fill="#a5b8ac" font-size="14">Jplazap/apprevista_UEQ</text><text x="1230" y="804" text-anchor="end" fill="#f5c542" font-size="14" font-weight="bold">ILUSTRACIÓN · NO ES EVIDENCIA DE COMPILACIÓN</text>
+</g></svg>

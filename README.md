@@ -41,6 +41,12 @@ En Windows, desde la raíz: `gradlew.bat assembleDebug`.
 - `app/src/main/res/drawable/`: iconografía y recursos visuales.
 - `gradle/`: configuración y wrapper del proyecto.
 
+## Vista ilustrativa de compilación e interfaz
+
+![Ilustración del proceso Gradle y maqueta de Revistas UTEQ](docs/vista-compilacion.svg)
+
+*Maqueta técnica basada en los recursos XML y la configuración del proyecto. No es una captura real de Android Studio ni acredita una compilación exitosa.*
+
 ## Validación
 
 Se revisó la sintaxis XML de los recursos y manifiesto. La compilación y ejecución en emulador están pendientes: el entorno de edición no pudo descargar la distribución de Gradle. No se incluyen capturas antiguas como evidencia del nuevo diseño.

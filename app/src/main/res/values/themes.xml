@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.AppRevistasCientificas" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_primary</item>
+        <item name="colorSecondary">@color/uteq_accent_gold</item>
+        <item name="android:statusBarColor">@color/uteq_bg_main</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@color/uteq_bg_main</item>
+    </style>
+    <style name="Theme.AppRevistasCientificas" parent="Base.Theme.AppRevistasCientificas" />
+</resources>

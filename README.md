@@ -1,43 +1,48 @@
 # Revistas UTEQ
 
-Aplicación académica Android en Kotlin para explorar las revistas científicas de la Universidad Técnica Estatal de Quevedo, sus ediciones y artículos. Adaptación del proyecto base entregado para la actividad; no es una aplicación oficial de la universidad.
+Aplicación académica Android en Kotlin para explorar las revistas científicas de la Universidad Técnica Estatal de Quevedo, sus ediciones y artículos. Adaptación de la aplicación base entregada para la actividad; no es una aplicación oficial de la universidad.
 
-> Estado: README publicado. El código fuente rediseñado está preparado en un ZIP, pendiente de subir al repositorio. Compilación y ejecución en emulador pendientes de verificación.
+## Características
 
-## Características de la versión preparada
-
-- Interfaz verde y dorada con imagen institucional y catálogo de revistas.
-- Ciencias Sociales y Económicas, Ciencia y Tecnología e InGenio, con actualización mediante la API pública.
-- Portadas sin recorte, navegación por ediciones y artículos.
-- Autores, resúmenes, DOI, lectura HTML y descarga de PDF según disponibilidad del servicio.
-- Catálogo local de respaldo, estados de carga y reintento manual.
-- Visor HTML con indicador de carga, regreso y recarga.
+- Inicio renovado con identidad verde y dorada, imagen institucional de la UTEQ y catálogo de revistas.
+- Catálogo inicial de Ciencias Sociales y Económicas, Ciencia y Tecnología e InGenio, actualizado mediante la API pública.
+- Portadas sin recorte en las tarjetas, ediciones y publicaciones.
+- Consulta de autores, resúmenes, DOI, lectura HTML y descarga de PDF según disponibilidad del servicio.
+- Estados de carga, reintento manual y catálogo local de respaldo; las ediciones y artículos requieren conexión.
+- Visor HTML con indicador de carga, botón de regreso y recarga.
 
 ## Tecnologías
 
-Kotlin, Android XML, Material 3, RecyclerView, Volley, Glide, WebView y DownloadManager.
+Kotlin · Android XML · Material 3 · RecyclerView · Volley · Glide · WebView · DownloadManager.
 
-## Fuentes oficiales
+## Servicios e imágenes
 
-- [Portal de revistas UTEQ](https://revistas.uteq.edu.ec/)
-- [API de revistas](https://revistas.uteq.edu.ec/ws/journals.php)
+- Portal: https://revistas.uteq.edu.ec/
+- Revistas: https://revistas.uteq.edu.ec/ws/journals.php
 - Ediciones: `https://revistas.uteq.edu.ec/ws/issues.php?j_id={journal_id}`
 - Artículos: `https://revistas.uteq.edu.ec/ws/pubs.php?i_id={issue_id}`
-- [Imagen institucional UTEQ](https://www.uteq.edu.ec/comunicacion/noticia/bienvenidos-a-la-uteq-guia-practica-para-estudiantes-nuevos-2025-spa)
+- Imagen institucional: [Guía para estudiantes nuevos, UTEQ](https://www.uteq.edu.ec/comunicacion/noticia/bienvenidos-a-la-uteq-guia-practica-para-estudiantes-nuevos-2025-spa).
 
-Las imágenes se cargan mediante Glide desde Internet y pertenecen a sus titulares.
+Las imágenes se solicitan por HTTPS mediante Glide; se muestran recursos de respaldo si no están disponibles. Los nombres, imágenes y publicaciones pertenecen a sus respectivos titulares. El proyecto no reclama autoría sobre ellas.
 
-## Instalación cuando esté publicado el código
+## Instalación
 
-1. Clonar el repositorio o extraer el ZIP del proyecto.
-2. Abrir la raíz con `settings.gradle.kts` en Android Studio.
-3. Sincronizar Gradle con conexión a Internet (configuración original: AGP 9.4.1, Gradle 9.6.0, SDK 37).
-4. Ejecutar en Android 14 (API 34) o posterior.
+1. Clonar el repositorio una vez cargado el código fuente o extraer el ZIP del proyecto.
+2. Abrir la carpeta que contiene `settings.gradle.kts` en Android Studio.
+3. Sincronizar Gradle con conexión a Internet y con una versión compatible con el catálogo original (AGP 9.4.1, Gradle 9.6.0, SDK 37).
+4. Seleccionar un dispositivo Android 14 (API 34) o posterior y ejecutar **Run**.
 
-Windows: `gradlew.bat assembleDebug`.
+En Windows, desde la raíz: `gradlew.bat assembleDebug`.
+
+## Estructura
+
+- `app/src/main/java/com/uteq/software/apprevistascientifica/`: actividades, adaptadores, modelos, cliente API y utilidades.
+- `app/src/main/res/layout/`: pantallas y tarjetas XML.
+- `app/src/main/res/drawable/`: iconografía y recursos visuales.
+- `gradle/`: configuración y wrapper del proyecto.
 
 ## Validación
 
-Sintaxis XML revisada. No se ha confirmado la compilación, porque el entorno no pudo descargar Gradle. Las capturas nuevas se deberán obtener tras ejecutar la aplicación.
+Se revisó la sintaxis XML de los recursos y manifiesto. La compilación y ejecución en emulador están pendientes: el entorno de edición no pudo descargar la distribución de Gradle. No se incluyen capturas antiguas como evidencia del nuevo diseño.
 
-Adaptación académica para Jplazap/apprevista_UEQ.
+Adaptación académica para el repositorio [Jplazap/apprevista_UEQ](https://github.com/Jplazap/apprevista_UEQ).

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/uteq_bg_main">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp"
+        android:background="@color/uteq_card_bg">
+        <ImageView android:layout_width="52dp" android:layout_height="48dp" android:src="@drawable/logo"
+            android:scaleType="fitCenter" android:contentDescription="Logo UTEQ" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Biblioteca científica" android:textColor="@color/uteq_text_title" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Universidad Técnica Estatal de Quevedo" android:textColor="@color/uteq_text_muted" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp" android:layout_marginTop="12dp" android:layout_marginBottom="14dp"
+        app:cardCornerRadius="20dp" app:cardBackgroundColor="@color/uteq_primary_dark" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <ImageView android:id="@+id/campus_image" android:layout_width="match_parent" android:layout_height="116dp"
+                android:scaleType="centerCrop" android:src="@drawable/bg_campus_placeholder" android:contentDescription="Imagen institucional de la UTEQ" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INVESTIGACIÓN UTEQ"
+                    android:textColor="#F5C542" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.12" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                    android:text="Revistas científicas" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                    android:text="Explora ediciones, artículos y conocimiento académico." android:textColor="#E1EFE5" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="20dp"
+        android:text="Catálogo de revistas" android:textColor="@color/uteq_text_title" android:textSize="20sp" android:textStyle="bold" />
+    <TextView android:id="@+id/estado" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="44dp" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="6dp"
+        android:background="?attr/selectableItemBackground" android:text="Actualizando catálogo…" android:textColor="@color/uteq_text_muted" android:textSize="13sp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/lista" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:paddingHorizontal="16dp" android:paddingBottom="12dp" android:clipToPadding="false" />
+</LinearLayout>

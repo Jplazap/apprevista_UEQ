@@ -27,7 +27,7 @@ Las imágenes se solicitan por HTTPS mediante Glide; se muestran recursos de res
 
 ## Instalación
 
-1. Clonar el repositorio una vez cargado el código fuente o extraer el ZIP del proyecto.
+1. Clonar el repositorio (`git clone https://github.com/Jplazap/apprevista_UEQ.git`) o descargar el ZIP desde GitHub.
 2. Abrir la carpeta que contiene `settings.gradle.kts` en Android Studio.
 3. Sincronizar Gradle con conexión a Internet y con una versión compatible con el catálogo original (AGP 9.4.1, Gradle 9.6.0, SDK 37).
 4. Seleccionar un dispositivo Android 14 (API 34) o posterior y ejecutar **Run**.
